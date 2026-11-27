@@ -1,6 +1,6 @@
 {
   "schema_version": 7,
-  "generated_at": "2026-11-26T03:34:29.033266+00:00",
+  "generated_at": "2026-11-27T03:38:41.496158+00:00",
   "is_sample_data": false,
   "equity_curve": [
     {
@@ -286,6 +286,10 @@
     {
       "t": "2026-11-26T03:34:29.013637",
       "equity": 95123.13
+    },
+    {
+      "t": "2026-11-27T03:38:41.474385",
+      "equity": 96095.16
     }
   ],
   "benchmark_curve": [
@@ -572,6 +576,10 @@
     {
       "t": "2026-11-26T03:34:29.013637",
       "equity": 89883.3800247573
+    },
+    {
+      "t": "2026-11-27T03:38:41.474385",
+      "equity": 94115.57756205615
     }
   ],
   "baseline_curve": [
@@ -858,18 +866,22 @@
     {
       "t": "2026-11-26T03:34:29.013637",
       "equity": 93853.10424695277
+    },
+    {
+      "t": "2026-11-27T03:38:41.474385",
+      "equity": 93853.10424695277
     }
   ],
   "performance_stats": {
-    "sharpe_ratio": -0.9267268581156238,
-    "sortino_ratio": -1.225524877477255,
+    "sharpe_ratio": -0.7094607320285562,
+    "sortino_ratio": -0.9444383455521771,
     "max_drawdown": 0.0998292997782632,
-    "total_return": -0.048768699999999957,
-    "alpha_annualized": -0.21086270822700046,
-    "beta": -0.12601011272149637,
-    "benchmark_total_return": -0.10116619975242705,
+    "total_return": -0.03904839999999996,
+    "alpha_annualized": -0.13482698996714176,
+    "beta": -0.046136043387081924,
+    "benchmark_total_return": -0.05884422437943853,
     "baseline_total_return": -0.061468957530472254,
-    "active_management_effect": 0.012700257530472298
+    "active_management_effect": 0.022420557530472292
   },
   "active_risk_profile": "balanced",
   "rebalance_generated_at": "2026-11-16T23:11:18.547991",
@@ -1142,7 +1154,7 @@
       "symbol": "AAPL",
       "name": "Apple Inc.",
       "weight": 0.10217,
-      "market_value_usd": 9718.7301921,
+      "market_value_usd": 9818.0424972,
       "current_price": 352.78,
       "cost_basis": 310.8546907102311,
       "pct_since_purchase": 0.13487108460219535
@@ -1151,7 +1163,7 @@
       "symbol": "NVDA",
       "name": "NVIDIA Corporation",
       "weight": 0.0976,
-      "market_value_usd": 9284.017488000001,
+      "market_value_usd": 9378.887616000002,
       "current_price": 156.14,
       "cost_basis": 212.75020084681003,
       "pct_since_purchase": -0.26608764937228896
@@ -1160,7 +1172,7 @@
       "symbol": "MSFT",
       "name": "Microsoft Corporation",
       "weight": 0.09619,
-      "market_value_usd": 9149.893874700001,
+      "market_value_usd": 9243.3934404,
       "current_price": 517.99,
       "cost_basis": 485.4127777670204,
       "pct_since_purchase": 0.06711241179690465
@@ -1169,7 +1181,7 @@
       "symbol": "GOOGL",
       "name": "Alphabet Inc.",
       "weight": 0.09532,
-      "market_value_usd": 9067.136751600001,
+      "market_value_usd": 9159.7906512,
       "current_price": 283.72,
       "cost_basis": 340.55727066338306,
       "pct_since_purchase": -0.16689489715685057
@@ -1178,7 +1190,7 @@
       "symbol": "V",
       "name": "Visa Inc.",
       "weight": 0.0526,
-      "market_value_usd": 5003.476638,
+      "market_value_usd": 5054.605416,
       "current_price": 426.46,
       "cost_basis": 372.5980180397303,
       "pct_since_purchase": 0.14455788638823724
@@ -1187,7 +1199,7 @@
       "symbol": "DIS",
       "name": "The Walt Disney Company",
       "weight": 0.04564,
-      "market_value_usd": 4341.4196532000005,
+      "market_value_usd": 4385.7831024,
       "current_price": 118.7,
       "cost_basis": 114.59942053952489,
       "pct_since_purchase": 0.035781851611202904
@@ -1196,7 +1208,7 @@
       "symbol": "KO",
       "name": "The Coca-Cola Company",
       "weight": 0.04517,
-      "market_value_usd": 4296.7117821,
+      "market_value_usd": 4340.6183772,
       "current_price": 99.48,
       "cost_basis": 92.61469986623656,
       "pct_since_purchase": 0.07412754285959999
@@ -1205,7 +1217,7 @@
       "symbol": "CVX",
       "name": "Chevron Corporation",
       "weight": 0.04103,
-      "market_value_usd": 3902.9020239,
+      "market_value_usd": 3942.7844148,
       "current_price": 217.14,
       "cost_basis": 213.32937280642273,
       "pct_since_purchase": 0.01786264658938956
@@ -1214,7 +1226,7 @@
       "symbol": "JPM",
       "name": "JPMorgan Chase & Co.",
       "weight": 0.0403,
-      "market_value_usd": 3833.462139,
+      "market_value_usd": 3872.6349480000003,
       "current_price": 338.21,
       "cost_basis": 346.9232716477249,
       "pct_since_purchase": -0.025115846528083623
@@ -1223,7 +1235,7 @@
       "symbol": "XOM",
       "name": "Exxon Mobil Corporation",
       "weight": 0.03587,
-      "market_value_usd": 3412.0666731,
+      "market_value_usd": 3446.9333892,
       "current_price": 166.87,
       "cost_basis": 165.27497129535047,
       "pct_since_purchase": 0.009650757716963571
@@ -1232,7 +1244,7 @@
       "symbol": "JNJ",
       "name": "Johnson & Johnson",
       "weight": 0.03427,
-      "market_value_usd": 3259.8696651000005,
+      "market_value_usd": 3293.1811332,
       "current_price": 282.55,
       "cost_basis": 269.78106906731415,
       "pct_since_purchase": 0.0473307151492525
@@ -1241,7 +1253,7 @@
       "symbol": "UNH",
       "name": "UnitedHealth Group Incorporated",
       "weight": 0.03279,
-      "market_value_usd": 3119.0874327,
+      "market_value_usd": 3150.9602964,
       "current_price": 412.02,
       "cost_basis": 394.644713633302,
       "pct_since_purchase": 0.044027667840098955
@@ -1250,7 +1262,7 @@
       "symbol": "PG",
       "name": "Procter & Gamble Company",
       "weight": 0.02914,
-      "market_value_usd": 2771.8880082,
+      "market_value_usd": 2800.2129624,
       "current_price": 173.02,
       "cost_basis": 145.7970713777245,
       "pct_since_purchase": 0.18671793860486788
@@ -1259,7 +1271,7 @@
       "symbol": "BAC",
       "name": "Bank of America Corporation",
       "weight": 0.02733,
-      "market_value_usd": 2599.7151429,
+      "market_value_usd": 2626.2807228,
       "current_price": 50.08,
       "cost_basis": 59.25774351210757,
       "pct_since_purchase": -0.1548783832822181
@@ -1268,7 +1280,7 @@
       "symbol": "MCD",
       "name": "McDonald's Corporation",
       "weight": 0.02635,
-      "market_value_usd": 2506.4944755,
+      "market_value_usd": 2532.107466,
       "current_price": 274.67,
       "cost_basis": 266.22654064297035,
       "pct_since_purchase": 0.03171531785162238
@@ -1277,7 +1289,7 @@
       "symbol": "HON",
       "name": "Honeywell International Inc.",
       "weight": 0.02433,
-      "market_value_usd": 2314.3457529,
+      "market_value_usd": 2337.9952428,
       "current_price": 217.95,
       "cost_basis": 215.71234717756525,
       "pct_since_purchase": 0.01037331822546439
@@ -1286,7 +1298,7 @@
       "symbol": "XLV",
       "name": "Health Care Select Sector SPDR Fund",
       "weight": 0.02038,
-      "market_value_usd": 1938.6093894,
+      "market_value_usd": 1958.4193608,
       "current_price": 187.88,
       "cost_basis": 175.5367910605788,
       "pct_since_purchase": 0.07031693393074212
@@ -1295,7 +1307,7 @@
       "symbol": "HD",
       "name": "The Home Depot Inc.",
       "weight": 0.01945,
-      "market_value_usd": 1850.1448785,
+      "market_value_usd": 1869.0508619999998,
       "current_price": 347.51,
       "cost_basis": 331.2336447278233,
       "pct_since_purchase": 0.04913859304827291
@@ -1304,7 +1316,7 @@
       "symbol": "USMV",
       "name": "iShares MSCI USA Min Vol Factor ETF",
       "weight": 0.01942,
-      "market_value_usd": 1847.2911846000002,
+      "market_value_usd": 1866.1680072000001,
       "current_price": 103.27,
       "cost_basis": 101.54649429159484,
       "pct_since_purchase": 0.01697257714733155
@@ -1313,7 +1325,7 @@
       "symbol": "XLF",
       "name": "Financial Select Sector SPDR Fund",
       "weight": 0.01762,
-      "market_value_usd": 1676.0695506000002,
+      "market_value_usd": 1693.1967192000002,
       "current_price": 58.18,
       "cost_basis": 57.31959856348503,
       "pct_since_purchase": 0.015010597737561285
@@ -1322,7 +1334,7 @@
       "symbol": "XLK",
       "name": "Technology Select Sector SPDR Fund",
       "weight": 0.01613,
-      "market_value_usd": 1534.3360868999998,
+      "market_value_usd": 1550.0149308,
       "current_price": 164.76,
       "cost_basis": 173.82671114258517,
       "pct_since_purchase": -0.0521594816066445
@@ -1331,7 +1343,7 @@
       "symbol": "XLI",
       "name": "Industrial Select Sector SPDR Fund",
       "weight": 0.01468,
-      "market_value_usd": 1396.4075484,
+      "market_value_usd": 1410.6769488,
       "current_price": 165.66,
       "cost_basis": 171.0854544036101,
       "pct_since_purchase": -0.03171195600773189
@@ -1340,7 +1352,7 @@
       "symbol": "XLP",
       "name": "Consumer Staples Select Sector SPDR Fund",
       "weight": 0.01444,
-      "market_value_usd": 1373.5779972,
+      "market_value_usd": 1387.6141104,
       "current_price": 92.6,
       "cost_basis": 86.33348512361238,
       "pct_since_purchase": 0.07258498678021877
@@ -1349,7 +1361,7 @@
       "symbol": "VLUE",
       "name": "iShares MSCI USA Value Factor ETF",
       "weight": 0.01376,
-      "market_value_usd": 1308.8942688,
+      "market_value_usd": 1322.2694016,
       "current_price": 184.89,
       "cost_basis": 196.1280934161849,
       "pct_since_purchase": -0.057299763743369564
@@ -1358,7 +1370,7 @@
       "symbol": "XLY",
       "name": "Consumer Discretionary Select Sector SPDR Fund",
       "weight": 0.00954,
-      "market_value_usd": 907.4746602,
+      "market_value_usd": 916.7478264,
       "current_price": 118.15,
       "cost_basis": 118.54136952533236,
       "pct_since_purchase": -0.003301543814614991
@@ -1367,7 +1379,7 @@
       "symbol": "QUAL",
       "name": "iShares MSCI USA Quality Factor ETF",
       "weight": 0.00919,
-      "market_value_usd": 874.1815647000001,
+      "market_value_usd": 883.1145204000001,
       "current_price": 55.16,
       "cost_basis": 55.15999999999999,
       "pct_since_purchase": 1.288148541987129e-16
@@ -1376,7 +1388,7 @@
       "symbol": "XLE",
       "name": "Energy Select Sector SPDR Fund",
       "weight": 0.00829,
-      "market_value_usd": 788.5707477000001,
+      "market_value_usd": 796.6288764000001,
       "current_price": 63.69,
       "cost_basis": 64.43099801389229,
       "pct_since_purchase": -0.0115006446700162
@@ -1385,7 +1397,7 @@
       "symbol": "CAT",
       "name": "Caterpillar Inc.",
       "weight": 0.00782,
-      "market_value_usd": 743.8628766,
+      "market_value_usd": 751.4641512000001,
       "current_price": 570.49,
       "cost_basis": 667.8317811713885,
       "pct_since_purchase": -0.1457579347311823
@@ -1394,7 +1406,7 @@
       "symbol": "MTUM",
       "name": "iShares MSCI USA Momentum Factor ETF",
       "weight": 0.00319,
-      "market_value_usd": 303.4427847,
+      "market_value_usd": 306.54356040000005,
       "current_price": 65.71,
       "cost_basis": 65.71,
       "pct_since_purchase": 0.0
@@ -3222,8 +3234,8 @@
       }
     ],
     "return_decomposition": {
-      "beta_contribution": 0.01274796423440875,
-      "skill_contribution": -0.061516664234408706
+      "beta_contribution": 0.00271483968904896,
+      "skill_contribution": -0.04176323968904892
     }
   },
   "attribution": {
